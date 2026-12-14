@@ -37,22 +37,29 @@ function updateDecryptCountdown(){
     .map(v=>String(v).padStart(2,'0')).join(' : ');
 }
 
+function unlockState(){
+  const [view, category, number]=location.hash.slice(1).split('/');
+  if(view==='game'){
+    const content=GAME_CONTENT[category]?.[number]||{};
+    return `${view}/${category}/${number}:${Boolean(isLocked(content))}`;
+  }
+  if(view==='category'){
+    const cat=CATEGORIES.find(c=>c.id===category);
+    if(cat){
+      const locks=cat.games.map((_,i)=>Boolean(isLocked(GAME_CONTENT[category]?.[i+1]||{})));
+      return `${view}/${category}:${locks.join(',')}`;
+    }
+  }
+  return null;
+}
+
 function monitorUnlock(){
-  const route=location.hash.slice(1).split('/');
-  if(route[0]!=='game'){
-    lastUnlockState=null;
-    return;
-  }
-
-  const content=GAME_CONTENT[route[1]]?.[route[2]]||{};
-  const state=route.join('/')+':'+Boolean(isLocked(content));
-
-  if(lastUnlockState!==state){
+  const state=unlockState();
+  if(state!==lastUnlockState){
     lastUnlockState=state;
-    render();
+    if(state!==null)render();
   }
-
-  updateDecryptCountdown();
+  if(location.hash.startsWith('#game/'))updateDecryptCountdown();
 }
 
 function classifiedPanel(content){
@@ -95,7 +102,10 @@ function appendChallengeExtras(panel,content){
       panel.append(el('p','',rule));
     }
   }
-}function render(){
+}
+
+function render(){
+  lastUnlockState=unlockState();
   const route=location.hash.slice(1).split('/');
   let view=route[0]||'home';
   const cat=CATEGORIES.find(c=>c.id===route[1]);
