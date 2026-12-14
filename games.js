@@ -29,6 +29,7 @@ const GAME_CONTENT = {
       "location": "Basement",
       "rules": [
         "Each attempt consists of three shots, with a maximum possible score of 30 points.",
+"All shots must be taken standing and unsupported.",
         "0–17 points: No coins.",
         "18–23 points: 1 Brute coin.",
         "24–29 points: 2 Brute coins.",
