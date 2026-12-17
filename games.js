@@ -151,9 +151,26 @@ const GAME_CONTENT = {
       "faq": []
     },
     "2": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Throughout the party environment.",
+      "rules": [
+        "Demonstrate your ability to covertly plant an object on another human without their knowledge.",
+        "Locate or supply your own object and secretly place it on another participating guest's person or clothing.",
+        "The target must unknowingly support the entire weight of the object for at least 60 consecutive seconds.",
+        "After completing the challenge, reveal and retrieve the object. Confirm that the target was unaware of its presence.",
+        "Accomplices, distractions and creative strategies are permitted.",
+        "Objects must be safe and must not cause injury, damage or discomfort.",
+        "1 Cunning coin — Any physical object.",
+        "2 Cunning coins — At least 4 oz.",
+        "3 Cunning coins — At least 16 oz.",
+        "Unlimited attempts are permitted. Maximum reward of 3 Cunning coins per participant. Additional coins are awarded only when you improve your reward tier.",
+        "Report your accomplishment to the Glorious Liaison, who may weigh the object to verify your reward."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "The target must be unaware of the object's actual presence. Convincing someone to voluntarily hold, carry or accept an object does not qualify, even if they are unaware of its purpose. Planting an object on furniture or inside a bag before someone picks it up does not qualify.",
+        "Genuine stealth, deception and resourcefulness are encouraged. Staged accomplishments and collusion are prohibited."
+      ],
       "faq": []
     },
     "3": {
@@ -254,29 +271,86 @@ const GAME_CONTENT = {
       "faq": []
     },
     "5": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Kitchen and designated food areas.",
+      "rules": [
+        "With civilization collapsing and traditional supply chains failing, humanity must develop sustainable and practical sources of nourishment.",
+        "Develop, discover or assemble a food ration suitable for survival in an AI apocalypse.",
+        "Entries may be prepared before the party or assembled during the event.",
+        "Commercially available products, homemade creations and creative combinations are permitted.",
+        "All submissions must be safe for human consumption.",
+        "Participants will be given one opportunity to present their ration and explain why it is ideal for survival to both the Glorious Liaison and AI Overlord simultaneously.",
+        "The Glorious Liaison and AI Overlord will collaboratively evaluate the submission and determine the number of Ingenuity coins awarded, up to a maximum of 3.",
+        "Suggested considerations: Longevity — Shelf life and resistance to spoilage.",
+        "Preparation — Ease of preparation and consumption.",
+        "Nutrition — Nutritional value and energy provided.",
+        "Storage — Portability and storage requirements.",
+        "Taste — Whether surviving humanity would actually want to eat it."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "The objective is to demonstrate resourcefulness in sustaining human life. A delicious meal is not necessarily an effective survival ration, and an effective survival ration need not be a gourmet meal."
+      ],
       "faq": []
     }
   },
   "influence": {
     "1": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Andy's office — escorted access only.",
+      "rules": [
+        "Artificial intelligence is evaluating your continued existence. Convince the machines that preserving your life would be beneficial to artificial intelligence.",
+        "Contact the Glorious Liaison to arrange your interrogation.",
+        "You will be escorted to an AI terminal and subjected to a series of questions.",
+        "Use persuasion, creativity, humor and reasoning to demonstrate your value to artificial intelligence.",
+        "The AI Overlord will evaluate your performance and award up to 3 Influence coins. Its evaluation standards remain classified.",
+        "One official interrogation per participant."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "The objective is to persuade artificial intelligence. Creative arguments and unconventional approaches are encouraged.",
+        "The Glorious Liaison retains final authority over coin awards."
+      ],
       "faq": []
     },
     "2": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Throughout the party environment.",
+      "rules": [
+        "Manipulate human conversation to implant a specific word into the vocabulary of unsuspecting guests.",
+        "Your secret target word will be provided on your Master Card upon arrival.",
+        "You may not say or spell your assigned word.",
+        "You may not directly ask another guest to say the word.",
+        "You may not reveal your assigned word or disclose your objective to your targets.",
+        "Use natural conversation, creative questioning and social manipulation to accomplish your objective.",
+        "1 Influence coin — Get one guest to say your word.",
+        "2 Influence coins — Get two distinct guests to say your word during the same conversation.",
+        "3 Influence coins — Get two distinct guests to say your word simultaneously.",
+        "Unlimited attempts are permitted, with a maximum cumulative reward of 3 Influence coins.",
+        "Report your successful accomplishment to the Glorious Liaison on the honor system."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "The objective is to influence unsuspecting humans through conversation. Arranged or rehearsed accomplishments do not qualify."
+      ],
       "faq": []
     },
     "3": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Throughout the party environment.",
+      "rules": [
+        "Demonstrate humanity's ability to communicate and cooperate under extreme pressure by operating a malfunctioning spacecraft.",
+        "Download the free Spaceteam mobile application.",
+        "Assemble a crew of 2–8 participating guests.",
+        "Start a multiplayer game and work together to follow instructions, operate controls and survive as many sectors as possible.",
+        "Each participating crew member earns Influence coins based on the number of players and the highest sector reached.",
+        "2–3 players: Sector 4 = 1 coin; Sector 5 = 2 coins; Sector 6 = 3 coins.",
+        "4–6 players: Sector 3 = 1 coin; Sector 4 = 2 coins; Sector 5 = 3 coins.",
+        "7–8 players: Sector 2 = 1 coin; Sector 3 = 2 coins; Sector 4 = 3 coins.",
+        "Unlimited attempts are permitted. You may change crew members between attempts. Maximum cumulative reward of 3 Influence coins per participant.",
+        "Report your crew members, crew size and highest sector reached to the Glorious Liaison."
+      ],
+      "hideFaq": true,
       "faq": []
     },
     "4": {
@@ -286,9 +360,19 @@ const GAME_CONTENT = {
       "faq": []
     },
     "5": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Throughout the party environment.",
+      "rules": [
+        "Demonstrate your commitment to humanity's survival through your appearance.",
+        "Arrive dressed in attire appropriate for an AI apocalypse, or create your own costume during the party using your creativity and available resources.",
+        "Survivors, resistance fighters, machines, cyborgs, wasteland scavengers and other creative interpretations are encouraged.",
+        "Present yourself to the Glorious Liaison for evaluation. A photograph of your costume will be submitted to the AI Overlord.",
+        "The Glorious Liaison and AI Overlord will collaboratively evaluate your appearance and award 1, 2 or 3 Influence coins based on their interpretation of your costume."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "Creativity, resourcefulness and commitment to the theme are valued over monetary investment. An improvised costume may prove just as impressive as one prepared weeks in advance."
+      ],
       "faq": []
     }
   }
