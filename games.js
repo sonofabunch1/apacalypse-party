@@ -145,9 +145,26 @@ const GAME_CONTENT = {
   },
   "cunning": {
     "1": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Dining room — kitchen table.",
+      "rules": [
+        "Demonstrate your cunning and deception in a game of Screw Your Neighbor. A standard deck of cards will be provided.",
+        "Each player begins with three lives. Play until only one contestant remains.",
+        "At least three participating guests must begin the game for a victory to qualify for coins. Two-player games may be played for fun, but award no coins.",
+        "Winner's reward, based on the number of players at the beginning of the game:",
+        "2 players — No coins.",
+        "3–4 players — 1 Cunning coin.",
+        "5–6 players — 2 Cunning coins.",
+        "7 or more players — 3 Cunning coins.",
+        "Only the winner earns coins. Unlimited games are permitted, and rewards from separate qualifying victories accumulate to a maximum of 3 Cunning coins per participant.",
+        "For example, winning a four-player game and later winning a six-player game earns a total of 3 Cunning coins.",
+        "Report your victories, starting player counts and any coins already earned in this challenge to the Glorious Liaison. Results are accepted on the honor system."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "Play genuine, competitive games. Bluffing and strategic play are encouraged; rigging games, arranging victories and falsely reporting results are prohibited.",
+        "Guests caught cheating will be immediately eliminated from the survival competition."
+      ],
       "faq": []
     },
     "2": {
@@ -180,9 +197,22 @@ const GAME_CONTENT = {
       "faq": []
     },
     "4": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Approach the Glorious Liaison individually.",
+      "rules": [
+        "Demonstrate your resourcefulness by completing a unique assignment issued by the AI Overlord.",
+        "Approach the Glorious Liaison alone. He will summon the AI Overlord, and you must choose your desired difficulty.",
+        "Easy — 1 Cunning coin for successful completion.",
+        "Medium — 2 Cunning coins for successful completion.",
+        "Hard — 3 Cunning coins for successful completion.",
+        "Choose carefully. You receive only one assignment and one attempt. If you fail, you may not request a replacement assignment, retry the challenge or switch to a lower difficulty.",
+        "This is an individual challenge. Assignments are issued to individual contestants only, not pairs or teams. You must personally complete your assignment and report to the Glorious Liaison.",
+        "Follow the instructions issued by the Overlord. Report the result directly to the Glorious Liaison to claim your coins."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "Your assignment is intended to test your own creativity, adaptability and resourcefulness. Do not have another contestant complete your assignment for you. Follow the conditions of your assigned task."
+      ],
       "faq": []
     },
     "5": {
@@ -265,9 +295,37 @@ const GAME_CONTENT = {
       ]
     },
     "4": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Bar.",
+      "rules": [
+        "Demonstrate your technical ingenuity using the provided Snap Circuits components. Select and construct any one of the following fifteen circuits, then demonstrate that it functions as required to the Glorious Liaison.",
+        "LEVEL 1 — 1 Ingenuity coin",
+        "Bunker Authorization — Illuminate an LED only when both switches are activated.",
+        "Dual Illumination — Illuminate two lights simultaneously using one switch.",
+        "Launch Warning — Successfully launch the flying fan.",
+        "Adjustable Beacon — Construct a light with adjustable brightness.",
+        "Emergency Override — Illuminate an LED by activating either of two switches independently.",
+        "LEVEL 2 — 2 Ingenuity coins",
+        "Intruder Alarm — Activate a light and an audible alarm simultaneously using one switch.",
+        "Blackout Protection — Illuminate a light when its sensor is covered and extinguish it when the sensor is exposed.",
+        "Security Override — Keep a light illuminated except while a button is pressed.",
+        "Emergency Strobe — Produce a continuously flashing light without manual intervention.",
+        "Security Checkpoint — Illuminate a green LED when a button is released and a red LED when it is pressed. Both LEDs must never be illuminated simultaneously.",
+        "LEVEL 3 — 3 Ingenuity coins",
+        "Variable Ventilation — Construct a fan with adjustable motor speed.",
+        "Intercepted Transmission — Record and play back a spoken message.",
+        "Resistance Radio — Construct a functioning FM radio capable of receiving a station.",
+        "Acoustic Surveillance — Use a visible meter to indicate changes in sound intensity.",
+        "Delayed Shutdown — Keep a light illuminated for at least three seconds after releasing a button, then have it extinguish automatically.",
+        "You may use Google, AI, electrical schematics and other research resources. You may not use exact illustrated Snap Circuits project diagrams.",
+        "You may attempt any difficulty directly. Unlimited attempts are permitted. Your highest successfully completed tier determines your total reward, with a maximum of 3 cumulative Ingenuity coins.",
+        "Do not remove any Snap Circuits components from the bar. Return all components to the designated area when finished.",
+        "MACHINE SECURITY ADVISORY: All components have been fitted with highly sophisticated imaginary explosives. Removing one from the bar will result in spontaneous detonation and the immediate elimination of the offending human. Management would prefer not to clean up the mess."
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "Research, experimentation and creative problem-solving are encouraged. The objective is to build a working circuit using your own resourcefulness, not to reproduce an exact illustrated Snap Circuits project diagram."
+      ],
       "faq": []
     },
     "5": {
@@ -354,9 +412,24 @@ const GAME_CONTENT = {
       "faq": []
     },
     "4": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Throughout the party environment.",
+      "rules": [
+        "Refer to the Human Network bingo card on your personal Master Card.",
+        "Find participating guests who satisfy the qualifying criteria listed in your squares and have them sign the appropriate squares.",
+        "Each guest may sign only one square on your card, even if they satisfy multiple criteria.",
+        "Completed horizontal, vertical and diagonal lines count toward your reward.",
+        "1 Influence coin — Complete one line.",
+        "2 Influence coins — Complete two lines.",
+        "3 Influence coins — Complete the entire card.",
+        "You may continue completing your card throughout the competition. Your reward is cumulative, with a maximum of 3 Influence coins. Additional coins are awarded only when you improve your reward tier.",
+        "Present your Master Card to the Glorious Liaison to claim your coins.",
+        "Can't find someone you need? Invite them to the party!"
+      ],
+      "hideFaq": true,
+      "spirit": [
+        "Meet people, build connections and find genuine matches for your criteria. Signatures must come from the qualifying guests themselves. False claims, fabricated signatures and knowingly signing a square without meeting its criteria are prohibited."
+      ],
       "faq": []
     },
     "5": {
