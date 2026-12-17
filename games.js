@@ -177,7 +177,7 @@ const GAME_CONTENT = {
         "Earn 1 Cunning coin for each unique device you successfully discover. Maximum reward: 3 Cunning coins per participant.",
         "Report your findings directly to the Glorious Liaison. Be prepared to explain what you discovered, where you discovered it, and how you obtained the code.",
         "AI assistance, research and collaboration are permitted. Each contestant claiming credit must physically locate the device and retrieve its code.",
-        "Leave every device in its original location and condition. Do not dismantle equipment, Leave every device in its original location and condition. Do not dismantle equipment, climb, or move heavy objects., climb, or move heavy objects.",
+        "Leave every device in its original location and condition. Do not dismantle equipment, Leave every device in its original location and condition. Do not dismantle equipment, climb, or move heavy objects.",
         "RESTRICTED SECTOR — UPSTAIRS. Entering the upper level without a homeowner or approved escort may result in immediate execution by the AI (elimination from survival).",
         "The intelligence dossier is available now. No coins may be earned before 4:00 PM Central on January 9, 2027."
       ],
