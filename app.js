@@ -82,6 +82,15 @@ function classifiedPanel(content){
 }
 
 function appendChallengeExtras(panel,content){
+  if(content.dossierUrl){
+    const access=el('div','upload-portal');
+    access.append(
+      el('h2','','Intercepted intelligence'),
+      link(content.dossierUrl,'back','Open Counter Intelligence dossier →')
+    );
+    panel.append(access);
+  }
+
   if(content.qrImage){
     const upload=el('div','upload-portal');
     const img=el('img','challenge-qr');
@@ -193,19 +202,22 @@ function render(){
 
       appendChallengeExtras(panel,content);
 
-      panel.append(el('h2','','Questions and clarifications'));
-
-      if(content.faq?.length){
-        for(const item of content.faq){
-          panel.append(
-            el('h3','',item.question),
-            el('p','',item.answer)
-          );
+      if(!content.hideFaq){
+        panel.append(el('h2','','Questions and clarifications'));
+  
+        if(content.faq?.length){
+          for(const item of content.faq){
+            panel.append(
+              el('h3','',item.question),
+              el('p','',item.answer)
+            );
+          }
+        }else{
+          panel.append(el('p','muted',
+            'A player-focused FAQ will be added after the rules are finalized.'
+          ));
         }
-      }else{
-        panel.append(el('p','muted',
-          'A player-focused FAQ will be added after the rules are finalized.'
-        ));
+  
       }
 
       p.append(panel);
