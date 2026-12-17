@@ -86,7 +86,7 @@ function appendChallengeExtras(panel,content){
     const access=el('div','upload-portal');
     access.append(
       el('h2','','Intercepted intelligence'),
-      link(content.dossierUrl,'back','Open Counter Intelligence dossier →')
+      link(content.dossierUrl,'dossier-button','ACCESS INTELLIGENCE DOSSIER →')
     );
     panel.append(access);
   }
