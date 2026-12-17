@@ -56,21 +56,52 @@ const CATEGORIES = [
 const GAME_CONTENT = {
   "brute": {
     "1": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Basement",
+      "rules": [
+        "Demonstrate your physical strength using the provided hand dynamometer.",
+        "Squeeze the dynamometer using one hand. Either hand may be used.",
+        "Do not use your other hand, body or surrounding objects for assistance.",
+        "Men: 90 lb = 1 Brute coin; 115 lb = 2 Brute coins; 140 lb = 3 Brute coins.",
+        "Women: 55 lb = 1 Brute coin; 70 lb = 2 Brute coins; 85 lb = 3 Brute coins.",
+        "Your highest legitimate reading determines your reward. No coins are awarded below the first threshold.",
+        "This challenge is self-administered and repeatable, with a lifetime maximum of 3 Brute coins per participant. Additional coins are awarded only when you improve your reward tier.",
+        "Report your result to Andy to claim your coins."
+      ],
       "faq": []
     },
     "2": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Basement — support beam. Look for the highlighted hang area.",
+      "rules": [
+        "Hang using both hands from the designated area of the support beam, supporting your entire body weight.",
+        "Timing begins when both feet leave the ground.",
+        "No outside physical support or assistance.",
+        "Timing ends when either hand releases the beam or either foot touches the ground.",
+        "Under 30 seconds: No coins.",
+        "30 seconds: 1 Brute coin.",
+        "60 seconds: 2 Brute coins.",
+        "120 seconds: 3 Brute coins. The attempt ends at 120 seconds.",
+        "Supervision is recommended. Stop if you cannot continue safely.",
+        "This challenge is repeatable, with a lifetime maximum of 3 Brute coins per participant. Additional coins are awarded only when you improve your reward tier.",
+        "Report your result to Andy to claim your coins."
+      ],
       "faq": []
     },
     "3": {
-      "status": "draft",
-      "location": "",
-      "rules": [],
+      "status": "final",
+      "location": "Back porch",
+      "rules": [
+        "Submerge both hands in the designated ice-water container up to the wrists. No gloves or insulating materials.",
+        "Maintain continuous immersion. Withdrawing either hand ends the attempt.",
+        "Under 30 seconds: No coins.",
+        "30 seconds: 1 Brute coin.",
+        "60 seconds: 2 Brute coins.",
+        "120 seconds: 3 Brute coins.",
+        "One supervised attempt per participant. End the attempt at 120 seconds at the latest. You may stop at any time, and the supervisor may stop the attempt for safety. Stop immediately if pain, numbness, discoloration or other adverse symptoms occur.",
+        "Guests who are intoxicated or have relevant circulation or nerve conditions should not participate.",
+        "Report your result to Andy to claim your coins."
+      ],
       "faq": []
     },
     "4": {
